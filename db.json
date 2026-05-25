@@ -1,0 +1,77 @@
+{
+  "products": [
+    {
+      "proid": 1,
+      "proname": "Mobile",
+      "proprice": 25000,
+      "id": "utZxkFT9nI4"
+    },
+    {
+      "proid": 2,
+      "proname": "Laptop",
+      "proprice": 55000,
+      "id": "JPFdrAUrVHM"
+    },
+    {
+      "proid": 3,
+      "proname": "Tablet",
+      "proprice": 18000,
+      "id": "T-n3DKVqAT4"
+    },
+    {
+      "proid": 4,
+      "proname": "Smart Watch",
+      "proprice": 12000,
+      "id": "s-3FJ3aIOkQ"
+    },
+    {
+      "proid": 5,
+      "proname": "Headphones",
+      "proprice": 3500,
+      "id": "IblwxUxVQb4"
+    },
+    {
+      "proid": 6,
+      "proname": "Keyboard",
+      "proprice": 2200,
+      "id": "GTRph7VP2x8"
+    },
+    {
+      "proid": 7,
+      "proname": "Mouse",
+      "proprice": 1500,
+      "id": "KMSbueV8ae0"
+    },
+    {
+      "proid": 8,
+      "proname": "Monitor",
+      "proprice": 17000,
+      "id": "Yde93BwUToQ"
+    },
+    {
+      "proid": 9,
+      "proname": "Printer",
+      "proprice": 9000,
+      "id": "AlVUfcMfkZo"
+    },
+    {
+      "proid": 10,
+      "proname": "Speaker",
+      "proprice": 4500,
+      "id": "Go5V4tqMvLU"
+    },
+    {
+      "proid": "11",
+      "proname": "Pen",
+      "proprice": "120",
+      "id": "hTg11r01awA"
+    },
+    {
+      "proid": "12",
+      "proname": "Pencil nw",
+      "proprice": "20",
+      "id": "jAkOybzdmck"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
